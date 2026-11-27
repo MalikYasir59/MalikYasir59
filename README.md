@@ -18,7 +18,7 @@ delivering real systems that reduce manual work, scale pipelines, and ship fast.
 
 ## 🚀 About me
 
-- 🔭 **Current Role:** AI Automation & Workflow Architect at **OzoneSync Limited**, Islamabad
+- 🔭 **Current Role:** AI Automation & Workflow Architect at **Ozone**, Islamabad
 - 🤖 **Currently Building:** AI-powered lead generation pipelines, RAG knowledge systems, and Make.com automation workflows for B2B clients
 - 🌐 **Full Stack Focus:** Next.js · Node.js · FastAPI · PostgreSQL · AWS — production-ready SaaS platforms
 - 🧠 **AI & LLM Stack:** OpenAI GPT-4 · Google Gemini · Anthropic Claude · LLaMA · LangChain · Pinecone
