@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi, I'm Malik Yasir </h1>
 
-<h3 align="center">AI Automation Engineer & Full Stack Developer | OzoneSync Limited</h3>
+<h3 align="center">AI Automation Engineer & Full Stack Developer | Ozone</h3>
 
 <p align="center">
 I build intelligent automation ecosystems and production-grade SaaS platforms.<br/>
